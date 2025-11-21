@@ -1,14 +1,28 @@
-# Ignore virtual environment
+# Virtual environment
 venv/
+.env
+*.env
 
-# Ignore system files
+# Python cache
 __pycache__/
 *.pyc
 
-# Ignore model files if large
+# Model weights (large files)
 models/
 *.bin
 *.safetensors
+*.pt
+*.h5
 
-# Ignore cache
-.cache/
+# Streamlit cache
+.streamlit/
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+logs/
+*.log
