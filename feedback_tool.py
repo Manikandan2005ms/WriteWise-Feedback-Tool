@@ -143,7 +143,7 @@ def suggest_improvements(t5_pipeline, text: str) -> str:
         
         result = t5_pipeline(
             prompt,
-            max_length=512,
+            max_new_tokens=256,
             num_return_sequences=1,
             do_sample=False
         )
